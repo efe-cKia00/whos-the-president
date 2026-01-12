@@ -1,0 +1,7 @@
+C:\Users\efe.awo\Downloads\WTP.pdb
+C:\Users\efe.awo\Downloads\D3DCompiler_47_cor3.dll
+C:\Users\efe.awo\Downloads\PenImc_cor3.dll
+C:\Users\efe.awo\Downloads\PresentationNative_cor3.dll
+C:\Users\efe.awo\Downloads\vcruntime140_cor3.dll
+C:\Users\efe.awo\Downloads\wpfgfx_cor3.dll
+C:\Users\efe.awo\Downloads\WTP.exe

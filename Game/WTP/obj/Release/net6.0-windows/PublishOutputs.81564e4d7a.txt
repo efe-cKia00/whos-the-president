@@ -1,0 +1,5 @@
+C:\Users\efe.awo\Downloads\WTP.exe
+C:\Users\efe.awo\Downloads\WTP.dll
+C:\Users\efe.awo\Downloads\WTP.deps.json
+C:\Users\efe.awo\Downloads\WTP.runtimeconfig.json
+C:\Users\efe.awo\Downloads\WTP.pdb
